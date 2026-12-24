@@ -18,7 +18,7 @@ jobs:
     with:
       package-name: ${{ inputs.package-name }}
 
-  # TODO: Add the "analyze_package" job.
+  # TODO: Add the analyze_package job after integrating ni-python-styleguide.
 
   check_docs:
     if: ${{ needs.get_package_info.outputs.should-check-docs == 'true' }}
