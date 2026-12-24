@@ -37,6 +37,7 @@ jobs:
           else
             echo "No artifacts directory found."
           fi
+
           if [ -f artifacts/event_file/event.json ] && compgen -G "artifacts/test-results-*/*.xml" > /dev/null; then
             echo "ready=true" >> "$GITHUB_OUTPUT"
           else

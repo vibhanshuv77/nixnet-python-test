@@ -38,12 +38,10 @@ jobs:
     with:
       package-name: ${{ matrix.package-name }}
 
-  
   run_build_checks:
     name: Run build checks
     needs: check_packages
     uses: ./.github/workflows/run_build_checks.yml
-
 
   # Saves the triggering event so the workflow_run reporter can attribute
   # results to the right PR/commit. No write permissions needed.

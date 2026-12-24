@@ -18,8 +18,8 @@ jobs:
     with:
       package-name: ${{ inputs.package-name }}
 
-  # TODO: Add the "analyze_package" job after pyproject.toml is updated.
-  
+  # TODO: Add the "analyze_package" job.
+
   check_docs:
     if: ${{ needs.get_package_info.outputs.should-check-docs == 'true' }}
     name: Check docs for ${{ inputs.package-name }}
